@@ -1,6 +1,6 @@
 {
   "name": "@amzn/aws-waf-security-automations",
-  "version": "4.1.8",
+  "version": "4.1.9",
   "bin": {
     "infrastructure": "bin/aws-waf-security-automations.js"
   },
@@ -32,7 +32,7 @@
     "typescript": "^5.8.3"
   },
   "dependencies": {
-    "aws-cdk-lib": "2.273.0",
+    "aws-cdk-lib": "2.278.0",
     "constructs": "^10.4.2"
   },
   "overrides": {
