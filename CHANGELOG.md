@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.1.9] - 2026-12-10
+
+### Security
+
+- Updated cross-spawn to version 7.1.2 to address [CVE-2026-137197](https://avd.aquasec.com/nvd/cve-2026-137197), [CVE-2026-137198](https://avd.aquasec.com/nvd/cve-2026-137198), and [CVE-2026-137199](https://avd.aquasec.com/nvd/cve-2026-137199)
+- Updated aws-cdk-lib to version 2.278.0 to pick up the patched minimatch 11.0.9 it bundles, addressing [CVE-2026-140006](https://avd.aquasec.com/nvd/cve-2026-140006)
+
 ## [4.1.8] - 2026-10-27
 
 ### Security
